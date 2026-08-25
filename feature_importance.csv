@@ -1,0 +1,16 @@
+feature,importance
+amt_log,0.41422975
+is_night,0.23202291
+amt,0.1699758
+category,0.072319075
+hour,0.031819597
+age,0.0152002955
+gender,0.011925014
+city_pop,0.00911398
+city_pop_log,0.008403987
+job,0.0067598466
+month,0.006491326
+day_of_week,0.00595739
+state,0.0056082765
+merchant,0.0053258287
+distance_km,0.004846946
